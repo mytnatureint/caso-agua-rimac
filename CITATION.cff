@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si usas este código o estos datos procesados, cítalos así."
+type: software
+title: "Calidad del agua del río Rímac frente al ECA, de la cordillera a La Atarjea, 2014–2026"
+version: 1.0.0
+date-released: "2026-12-05"
+authors:
+  - family-names: Moya
+    given-names: Debra
+    affiliation: "M&T Nature Intelligence SAC"
+  - family-names: Tapia
+    given-names: Fernando
+    affiliation: "M&T Nature Intelligence SAC"
+license: MIT
+repository-code: "https://github.com/mytnatureint/caso-agua-rimac"
+url: "https://github.com/mytnatureint/caso-agua-rimac"
+keywords:
+  - calidad del agua
+  - río Rímac
+  - OEFA
+  - ECA
+  - Perú

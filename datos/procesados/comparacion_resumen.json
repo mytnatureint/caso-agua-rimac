@@ -1,0 +1,81 @@
+{
+ "comparaciones": 4552,
+ "estaciones": 70,
+ "por_estado": {
+  "cumple": 4077,
+  "supera": 469,
+  "en revisión": 3,
+  "no evaluable": 3
+ },
+ "en_revision_por_parametro": {
+  "Aluminio": 1,
+  "Manganeso": 1,
+  "Selenio": 1
+ },
+ "por_estado_y_ubicacion": {
+  "afluente clasificado": {
+   "cumple": 482,
+   "en revisión": 0,
+   "no evaluable": 0,
+   "supera": 29
+  },
+  "cauce del Rímac": {
+   "cumple": 3595,
+   "en revisión": 3,
+   "no evaluable": 3,
+   "supera": 440
+  }
+ },
+ "cauce_principal": {
+  "comparaciones": 4041,
+  "estaciones": 52,
+  "por_estado": {
+   "cumple": 3595,
+   "supera": 440,
+   "en revisión": 3,
+   "no evaluable": 3
+  }
+ },
+ "no_evaluable_principal": {
+  "Cromo Total (1-A2)": 2,
+  "Antimonio (1-A2)": 1
+ },
+ "eca_usado": {
+  "1-A2": {
+   "Aluminio": 5.0,
+   "Antimonio": 0.02,
+   "Arsénico": 0.01,
+   "Bario": 1.0,
+   "Berilio": 0.04,
+   "Boro": 2.4,
+   "Cadmio": 0.005,
+   "Cobre": 2.0,
+   "Cromo Total": 0.05,
+   "Hierro": 1.0,
+   "Manganeso": 0.4,
+   "Mercurio": 0.002,
+   "Plomo": 0.05,
+   "Selenio": 0.04,
+   "Sulfatos": 500.0,
+   "Zinc": 5.0
+  },
+  "3-D1": {
+   "Aluminio": 5.0,
+   "Antimonio": null,
+   "Arsénico": 0.1,
+   "Bario": 0.7,
+   "Berilio": 0.1,
+   "Boro": 1.0,
+   "Cadmio": 0.01,
+   "Cobre": 0.2,
+   "Cromo Total": 0.1,
+   "Hierro": 5.0,
+   "Manganeso": 0.2,
+   "Mercurio": 0.001,
+   "Plomo": 0.05,
+   "Selenio": 0.02,
+   "Sulfatos": 1000.0,
+   "Zinc": 2.0
+  }
+ }
+}

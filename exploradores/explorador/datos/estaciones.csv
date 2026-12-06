@@ -1,0 +1,71 @@
+est,codigo,ubicacion,km_cauce,lon,lat
+5,AS-21,cauce del Rímac,5.1,-76.238186,-11.608329
+6,M-2,cauce del Rímac,11.5,-76.242848,-11.660565
+7,M-10,cauce del Rímac,14.4,-76.258215,-11.67859
+8,M-11,cauce del Rímac,14.7,-76.257323,-11.680972
+9,P-315,cauce del Rímac,25.3,-76.29422,-11.752312
+10,PW-08-02,cauce del Rímac,4.4,-76.242055,-11.603837
+11,QCH-23,cauce del Rímac,4.8,-76.238785,-11.605804
+12,ESP-AS-01,cauce del Rímac,5.7,-76.237163,-11.613437
+13,ESP-AS-2,cauce del Rímac,6.1,-76.236013,-11.616724
+14,P14,cauce del Rímac,29.4,-76.308502,-11.784294
+15,P5,cauce del Rímac,28.1,-76.304624,-11.773431
+16,P1B,afluente clasificado,29.4,-76.294583,-11.790642
+19,P-313C,cauce del Rímac,16.2,-76.264883,-11.691445
+20,P-313D,cauce del Rímac,16.4,-76.266095,-11.692561
+21,EF-7,cauce del Rímac,24.5,-76.290221,-11.746765
+23,ESP-AS-01,cauce del Rímac,35.8,-76.342505,-11.808624
+24,REG-HUI-ASR-01,afluente clasificado,77.7,-76.614288,-11.758895
+25,REG-HUI-ASR-02,afluente clasificado,77.7,-76.614932,-11.765463
+26,REG-PS-ASR-01,afluente clasificado,77.7,-76.502759,-11.662542
+29,ESP-3,cauce del Rímac,28.8,-76.304969,-11.780377
+30,P13,cauce del Rímac,29.0,-76.307585,-11.780691
+32,CA-HU-03,afluente clasificado,77.7,-76.353886,-11.652686
+33,CA-HU-06,afluente clasificado,77.7,-76.361391,-11.66166
+35,M-16,cauce del Rímac,14.3,-76.257316,-11.677536
+38,AG-1,afluente clasificado,29.4,-76.255676,-11.801666
+39,ESP-5,afluente clasificado,29.4,-76.307134,-11.784264
+40,"CTTE,3a,AG-2.",cauce del Rímac,33.4,-76.335524,-11.78934
+41,"CTTE,3a,AG-1.",cauce del Rímac,33.0,-76.335279,-11.786177
+43,PM-4,cauce del Rímac,10.7,-76.239677,-11.65415
+45,M-12,cauce del Rímac,9.9,-76.234681,-11.64862
+46,M-13,cauce del Rímac,10.0,-76.235942,-11.649519
+47,P2,cauce del Rímac,15.5,-76.261117,-11.687343
+48,P1,cauce del Rímac,13.5,-76.256726,-11.670677
+49,"74,3,P1",cauce del Rímac,13.3,-76.255867,-11.669468
+50,PM-3,cauce del Rímac,10.2,-76.236416,-11.650791
+53,PW-08-03,cauce del Rímac,4.7,-76.238564,-11.60466
+54,PW-08-04,cauce del Rímac,5.0,-76.238842,-11.607209
+55,PW-08-08,cauce del Rímac,6.5,-76.235296,-11.620515
+67,WS-1,cauce del Rímac,106.2,-76.899493,-12.013621
+68,ESP-ASR-1,cauce del Rímac,6.9,-76.234336,-11.623395
+69,ESP-8,cauce del Rímac,8.0,-76.232639,-11.633764
+72,LAG-06,afluente clasificado,77.7,-76.333965,-11.617246
+73,309,cauce del Rímac,12.7,-76.251542,-11.666268
+74,310,cauce del Rímac,13.0,-76.254316,-11.667242
+75,ESP-AS-1,cauce del Rímac,14.9,-76.259024,-11.682854
+76,"696,3,ESP-2",cauce del Rímac,67.0,-76.574512,-11.909196
+77,"696,3,ESP-1",cauce del Rímac,64.2,-76.552382,-11.914498
+78,ESP-AG-CHHUAN-01,cauce del Rímac,26.6,-76.301546,-11.761049
+79,ESP-AG-CHHUAN-02,cauce del Rímac,26.9,-76.302542,-11.76401
+80,P1,afluente clasificado,29.4,-76.298221,-11.789675
+81,P1-A,afluente clasificado,29.4,-76.296387,-11.789806
+82,"256,3,P5-A",cauce del Rímac,27.5,-76.303583,-11.768843
+83,PW-08-01,cauce del Rímac,3.4,-76.247433,-11.596431
+85,PW0807,cauce del Rímac,6.1,-76.238283,-11.616819
+89,"56, 3, P-4",cauce del Rímac,10.3,-76.2349,-11.65351
+95,ESP-AS-4,afluente clasificado,29.4,-76.234939,-11.863827
+96,ESP-AS-6,afluente clasificado,29.4,-76.235107,-11.856385
+97,ESP-AS-7,afluente clasificado,29.4,-76.257789,-11.800029
+98,ESP-AS-8,cauce del Rímac,29.9,-76.311931,-11.787633
+99,ESP-AS-CHH-02,cauce del Rímac,91.4,-76.775333,-11.974135
+100,ESP-AS-CHH-03,cauce del Rímac,92.5,-76.785027,-11.977486
+101,ESP-AS-CHH-01,cauce del Rímac,81.2,-76.69442,-11.937816
+106,AG-5,afluente clasificado,29.4,-76.291104,-11.793406
+116,ESP-AS-02,cauce del Rímac,5.9,-76.237107,-11.615372
+120,ESP-AS-5,cauce del Rímac,16.5,-76.266262,-11.694115
+122,ESP-AS-01,afluente clasificado,29.4,-76.245785,-11.808228
+123,ESP-AS-02,afluente clasificado,29.4,-76.247301,-11.806621
+132,P-315,cauce del Rímac,25.7,-76.294805,-11.755741
+133,ESP-AS-2,cauce del Rímac,9.7,-76.233956,-11.647384
+147,ESP-AS-1,afluente clasificado,29.4,-76.262951,-11.799002

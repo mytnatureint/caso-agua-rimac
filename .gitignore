@@ -1,0 +1,17 @@
+# Datos crudos: se regeneran con scripts/descarga/descargar.py
+datos/crudos/
+
+# Exportación de Shinylive: se regenera con `shinylive export`
+exploradores/explorador_web/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.python-version
+
+# Sistema y editores
+.DS_Store
+.vscode/
+.idea/
+*.parcial

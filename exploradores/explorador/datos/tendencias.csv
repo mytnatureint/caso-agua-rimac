@@ -1,0 +1,29 @@
+tramo,param,estratos,fechas_estrato,campanas,anio_ini,anio_fin,pct_censurado,S_regional,p_regional,S_campanas,p_campanas,sen_mg_L_anio,mediana_mg_L,sen_pct_anio,lectura,ic_bajo,ic_alto
+1 · Cabecera a río Blanco,Antimonio,9,45,53,2014,2026,49.7,2,0.9409,-78,0.2932,0.0007545943811026,0.01145,6.6,sin tendencia detectable,-128.5,133.1
+1 · Cabecera a río Blanco,Arsénico,9,46,54,2014,2026,31.4,-1,1.0,-16,0.8435,-0.0003469889839691,0.00979,-3.5,sin tendencia detectable,-28.3,3.1
+1 · Cabecera a río Blanco,Cadmio,9,46,54,2014,2026,49.7,-5,0.7762,-123,0.1084,1.602193283070584e-05,0.0007,2.3,sin tendencia detectable,-28.0,70.9
+1 · Cabecera a río Blanco,Hierro,9,46,54,2014,2026,4.6,10,0.5224,86,0.2634,0.0027780599130237,0.2813,1.0,sin tendencia detectable,-2.2,8.0
+1 · Cabecera a río Blanco,Manganeso,9,45,54,2014,2026,0.7,17,0.2411,-32,0.6833,0.0545484122310311,0.8897,6.1,sin tendencia detectable,-3.3,17.8
+1 · Cabecera a río Blanco,Plomo,9,46,54,2014,2026,25.0,11,0.4773,17,0.8332,0.0001479206701074,0.01,1.5,sin tendencia detectable,-4.5,14.2
+1 · Cabecera a río Blanco,Zinc,9,46,54,2014,2026,4.6,12,0.4344,-32,0.6833,0.00244394124847,0.1909,1.3,sin tendencia detectable,-4.5,8.6
+2 · Río Blanco a Qda. Parac,Antimonio,5,28,28,2015,2026,30.4,-3,0.863,-18,0.5135,0.0003819604528127,0.0052,7.3,sin tendencia detectable,,
+2 · Río Blanco a Qda. Parac,Arsénico,5,28,28,2015,2026,11.9,8,0.5459,4,0.9082,0.00156477453883,0.02505,6.2,sin tendencia detectable,-3.6,19.6
+2 · Río Blanco a Qda. Parac,Cadmio,5,28,28,2015,2026,22.4,-25,0.0384,-53,0.0457,-0.0005422131704005,0.00545,-9.9,sin tendencia detectable,-64.9,72.4
+2 · Río Blanco a Qda. Parac,Hierro,5,28,28,2015,2026,0.0,-11,0.3882,-3,0.9387,-0.0102912703850899,0.474,-2.2,sin tendencia detectable,-16.3,3.2
+2 · Río Blanco a Qda. Parac,Manganeso,5,28,28,2015,2026,0.0,-1,1.0,9,0.7585,-0.0022493903452443,0.32735,-0.7,sin tendencia detectable,-7.9,3.2
+2 · Río Blanco a Qda. Parac,Plomo,5,28,28,2015,2026,12.1,4,0.7958,28,0.2994,0.0024714990808592,0.0264,9.4,sin tendencia detectable,-11.9,49.9
+2 · Río Blanco a Qda. Parac,Zinc,5,28,28,2015,2026,1.7,-29,0.0157,-19,0.4891,-0.0799325184936113,1.20505,-6.6,sin tendencia detectable,-21.0,-1.1
+3 · Parac a río Santa Eulalia,Antimonio,2,22,25,2015,2026,50.0,-20,0.2956,-25,0.274,0.0003670910779087,0.00475,7.7,sin tendencia detectable,-32.7,48.6
+3 · Parac a río Santa Eulalia,Arsénico,2,22,25,2015,2026,8.3,6,0.7831,4,0.8912,0.0010204889406286,0.026,3.9,sin tendencia detectable,-2.4,18.0
+3 · Parac a río Santa Eulalia,Cadmio,2,22,25,2015,2026,31.2,-26,0.1688,-30,0.1862,-0.0002158525280764,0.00609,-3.5,sin tendencia detectable,-31.6,10.0
+3 · Parac a río Santa Eulalia,Hierro,2,22,25,2015,2026,0.0,14,0.4742,18,0.4384,0.0169584900731453,0.4953,3.4,sin tendencia detectable,-7.0,12.6
+3 · Parac a río Santa Eulalia,Manganeso,2,22,25,2015,2026,0.0,14,0.4742,20,0.3865,0.0059408728010825,0.24,2.5,sin tendencia detectable,-4.0,4.3
+3 · Parac a río Santa Eulalia,Plomo,2,22,25,2015,2026,14.6,37,0.0475,32,0.1577,0.0030051203501094,0.019,15.8,sin tendencia detectable,7.6,38.8
+3 · Parac a río Santa Eulalia,Zinc,2,22,25,2015,2026,0.0,-16,0.409,-10,0.6816,-0.0413420912397997,1.02,-4.1,sin tendencia detectable,-16.3,4.8
+4 · Santa Eulalia a La Atarjea,Antimonio,0,0,3,2015,2024,20.0,0,1.0,0,1.0,,0.0030499999999999,,datos insuficientes,,
+4 · Santa Eulalia a La Atarjea,Arsénico,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.01762,,datos insuficientes,,
+4 · Santa Eulalia a La Atarjea,Cadmio,0,0,3,2015,2024,40.0,0,1.0,0,1.0,,0.00084,,datos insuficientes,,
+4 · Santa Eulalia a La Atarjea,Hierro,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.261,,datos insuficientes,,
+4 · Santa Eulalia a La Atarjea,Manganeso,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.08625,,datos insuficientes,,
+4 · Santa Eulalia a La Atarjea,Plomo,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.0134,,datos insuficientes,,
+4 · Santa Eulalia a La Atarjea,Zinc,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.1687,,datos insuficientes,,

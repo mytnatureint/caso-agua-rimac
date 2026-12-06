@@ -1,0 +1,50 @@
+{
+ "area_km2_ANA": 3485.3575,
+ "tramos": 10,
+ "tramos_por_categoria_km": {
+  "Categoría 1A2": 278.0,
+  "Categoría 3": 21.2
+ },
+ "cauce_km": 135.2,
+ "cauce_tramos": [
+  {
+   "tramo": "1375548",
+   "km_ini": 0.0,
+   "categorias": "Categoría 1A2"
+  },
+  {
+   "tramo": "1375547",
+   "km_ini": 21.49,
+   "categorias": "Categoría 1A2"
+  },
+  {
+   "tramo": "1375545",
+   "km_ini": 29.39,
+   "categorias": "Categoría 1A2"
+  },
+  {
+   "tramo": "1375543",
+   "km_ini": 77.74,
+   "categorias": "Categoría 1A2"
+  },
+  {
+   "tramo": "1375541",
+   "km_ini": 112.45,
+   "categorias": "Categoría 1A2/Categoría 3"
+  }
+ ],
+ "saltos_entre_tramos_m": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "inicio_lonlat": [
+  -76.26356133999997,
+  -11.573349627999956
+ ],
+ "fin_lonlat": [
+  -77.14536161799998,
+  -12.029343075999982
+ ]
+}

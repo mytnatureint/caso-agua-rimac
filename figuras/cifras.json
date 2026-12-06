@@ -1,0 +1,614 @@
+{
+ "area_km2": 3485.3575,
+ "cauce_km": 114.0,
+ "cauce_total_km": 135.2,
+ "km_cat3": 114.0,
+ "estaciones": 148,
+ "por_ubicacion": {
+  "cauce del Rímac": 67,
+  "quebrada sin clasificar": 58,
+  "afluente clasificado": 23
+ },
+ "registros_utiles": 17493,
+ "estaciones_comparadas": 70,
+ "comparaciones": 4552,
+ "por_estado": {
+  "cumple": 4077,
+  "supera": 469,
+  "en revisión": 3,
+  "no evaluable": 3
+ },
+ "estaciones_cauce_comparadas": 52,
+ "estaciones_con_superacion": 57,
+ "pct_supera_por_parametro": {
+  "Arsénico": 49.0,
+  "Manganeso": 43.8,
+  "Cadmio": 20.2,
+  "Hierro": 16.8,
+  "Antimonio": 11.3,
+  "Plomo": 8.8,
+  "Aluminio": 3.4,
+  "Zinc": 2.0,
+  "Selenio": 1.1,
+  "Cobre": 1.0,
+  "Bario": 0.7,
+  "Berilio": 0.0,
+  "Boro": 0.0,
+  "Cromo Total": 0.0,
+  "Mercurio": 0.0,
+  "Sulfatos": 0.0
+ },
+ "arsenico_cauce": {
+  "n": 265,
+  "pct_supera": 52.1
+ },
+ "arsenico_por_seccion": {
+  "Rímac, cabecera a río Blanco": {
+   "n": 153,
+   "est": 32,
+   "pct_supera": 31.4,
+   "mediana_mg_L": 0.008
+  },
+  "Rímac, río Blanco a Qda. Parac": {
+   "n": 59,
+   "est": 9,
+   "pct_supera": 78.0,
+   "mediana_mg_L": 0.024
+  },
+  "Rímac, Parac a Santa Eulalia": {
+   "n": 48,
+   "est": 7,
+   "pct_supera": 81.2,
+   "mediana_mg_L": 0.026
+  },
+  "Rímac, Santa Eulalia a La Atarjea": {
+   "n": 5,
+   "est": 4,
+   "pct_supera": 100.0,
+   "mediana_mg_L": 0.0176
+  }
+ },
+ "tendencia_arsenico": {
+  "Rímac, cabecera a río Blanco": {
+   "sen_pct_anio": -3.5,
+   "ic90_pct_anio": [
+    -28.3,
+    3.1
+   ],
+   "lectura": "sin tendencia detectable",
+   "campanas": 54,
+   "pct_campanas_sobre_eca": 37.0,
+   "anios": [
+    2014,
+    2026
+   ]
+  },
+  "Rímac, río Blanco a Qda. Parac": {
+   "sen_pct_anio": 6.2,
+   "ic90_pct_anio": [
+    -3.6,
+    19.6
+   ],
+   "lectura": "sin tendencia detectable",
+   "campanas": 28,
+   "pct_campanas_sobre_eca": 78.6,
+   "anios": [
+    2015,
+    2026
+   ]
+  },
+  "Rímac, Parac a Santa Eulalia": {
+   "sen_pct_anio": 3.9,
+   "ic90_pct_anio": [
+    -2.4,
+    18.0
+   ],
+   "lectura": "sin tendencia detectable",
+   "campanas": 25,
+   "pct_campanas_sobre_eca": 84.0,
+   "anios": [
+    2015,
+    2026
+   ]
+  }
+ },
+ "huecos": {
+  "oefa_estaciones_hueco": 6,
+  "oefa_fechas_max_hueco": 2,
+  "ana_puntos_hueco": [
+   {
+    "CODIGO": "RRima6",
+    "km": 51.4
+   },
+   {
+    "CODIGO": "RRima14",
+    "km": 77.1
+   },
+   {
+    "CODIGO": "RRima8",
+    "km": 92.6
+   },
+   {
+    "CODIGO": "RRima19",
+    "km": 107.7
+   }
+  ],
+  "ana_puntos_cauce": 11,
+  "km_matucana": 42.7
+ },
+ "estacionalidad": {
+  "Rímac, cabecera a río Blanco": {
+   "Arsénico": {
+    "lluvias": {
+     "n": 58,
+     "pct_supera": 34.5
+    },
+    "estiaje": {
+     "n": 95,
+     "pct_supera": 29.5
+    }
+   },
+   "Manganeso": {
+    "lluvias": {
+     "n": 58,
+     "pct_supera": 51.7
+    },
+    "estiaje": {
+     "n": 94,
+     "pct_supera": 72.3
+    }
+   },
+   "fechas": {
+    "estiaje": 35,
+    "lluvias": 19
+   }
+  },
+  "Rímac, río Blanco a Qda. Parac": {
+   "Arsénico": {
+    "lluvias": {
+     "n": 34,
+     "pct_supera": 94.1
+    },
+    "estiaje": {
+     "n": 25,
+     "pct_supera": 56.0
+    }
+   },
+   "Manganeso": {
+    "lluvias": {
+     "n": 34,
+     "pct_supera": 64.7
+    },
+    "estiaje": {
+     "n": 25,
+     "pct_supera": 0.0
+    }
+   },
+   "fechas": {
+    "estiaje": 15,
+    "lluvias": 13
+   }
+  },
+  "Rímac, Parac a Santa Eulalia": {
+   "Arsénico": {
+    "lluvias": {
+     "n": 26,
+     "pct_supera": 84.6
+    },
+    "estiaje": {
+     "n": 22,
+     "pct_supera": 77.3
+    }
+   },
+   "Manganeso": {
+    "lluvias": {
+     "n": 26,
+     "pct_supera": 19.2
+    },
+    "estiaje": {
+     "n": 22,
+     "pct_supera": 0.0
+    }
+   },
+   "fechas": {
+    "estiaje": 13,
+    "lluvias": 12
+   }
+  },
+  "Qda. Parac": {
+   "Arsénico": {
+    "lluvias": {
+     "n": 8,
+     "pct_supera": 25.0
+    },
+    "estiaje": {
+     "n": 17,
+     "pct_supera": 17.6
+    }
+   },
+   "Manganeso": {
+    "lluvias": {
+     "n": 8,
+     "pct_supera": 0.0
+    },
+    "estiaje": {
+     "n": 17,
+     "pct_supera": 29.4
+    }
+   },
+   "fechas": {
+    "estiaje": 11,
+    "lluvias": 5
+   }
+  },
+  "Río Santa Eulalia": {
+   "Arsénico": {
+    "lluvias": {
+     "n": 0,
+     "pct_supera": null
+    },
+    "estiaje": {
+     "n": 8,
+     "pct_supera": 37.5
+    }
+   },
+   "Manganeso": {
+    "lluvias": {
+     "n": 0,
+     "pct_supera": null
+    },
+    "estiaje": {
+     "n": 8,
+     "pct_supera": 0.0
+    }
+   },
+   "fechas": {
+    "estiaje": 4
+   }
+  },
+  "Rímac, Santa Eulalia a La Atarjea": {
+   "Arsénico": {
+    "lluvias": {
+     "n": 0,
+     "pct_supera": null
+    },
+    "estiaje": {
+     "n": 5,
+     "pct_supera": 100.0
+    }
+   },
+   "Manganeso": {
+    "lluvias": {
+     "n": 0,
+     "pct_supera": null
+    },
+    "estiaje": {
+     "n": 5,
+     "pct_supera": 0.0
+    }
+   },
+   "fechas": {
+    "estiaje": 3
+   }
+  },
+  "Rímac, río Blanco a Santa Eulalia": {
+   "Arsénico": {
+    "lluvias": {
+     "n": 60,
+     "pct_supera": 90.0
+    },
+    "estiaje": {
+     "n": 47,
+     "pct_supera": 66.0
+    }
+   },
+   "Manganeso": {
+    "lluvias": {
+     "n": 60,
+     "pct_supera": 45.0
+    },
+    "estiaje": {
+     "n": 47,
+     "pct_supera": 0.0
+    }
+   }
+  }
+ },
+ "meses_lluvias": [
+  12,
+  1,
+  2,
+  3,
+  4
+ ],
+ "confluencias": {
+  "1375544": {
+   "nombre": "Río Santa Eulalia",
+   "km_confluencia": 77.7,
+   "dist_m": 0
+  },
+  "1375546": {
+   "nombre": "Quebrada Parac",
+   "km_confluencia": 29.4,
+   "dist_m": 0
+  },
+  "1375549": {
+   "nombre": "Río Blanco",
+   "km_confluencia": 21.5,
+   "dist_m": 0
+  }
+ },
+ "pueblos_km": {
+  "Casapalca": 10.1,
+  "San Mateo": 26.4,
+  "Matucana": 42.7,
+  "Chosica": 81.2,
+  "Chaclacayo": 90.0
+ },
+ "km_estaciones_cauce": [
+  3.4,
+  4.4,
+  4.7,
+  4.8,
+  5.0,
+  5.1,
+  5.7,
+  5.9,
+  6.1,
+  6.1,
+  6.5,
+  6.9,
+  8.0,
+  9.7,
+  9.9,
+  10.0,
+  10.2,
+  10.3,
+  10.7,
+  11.5,
+  12.7,
+  13.0,
+  13.3,
+  13.5,
+  14.3,
+  14.4,
+  14.7,
+  14.9,
+  15.5,
+  16.2,
+  16.4,
+  16.5,
+  24.5,
+  25.3,
+  25.7,
+  26.6,
+  26.9,
+  27.5,
+  28.1,
+  28.8,
+  29.0,
+  29.4,
+  29.9,
+  31.3,
+  31.4,
+  33.0,
+  33.4,
+  35.8,
+  36.3,
+  36.9,
+  38.0,
+  38.9,
+  43.7,
+  49.6,
+  59.2,
+  64.2,
+  67.0,
+  81.2,
+  84.8,
+  91.4,
+  92.5,
+  97.2,
+  97.4,
+  97.6,
+  106.2,
+  108.4,
+  111.8
+ ],
+ "tabla": {
+  "Rímac, cabecera a río Blanco": {
+   "Arsénico": 31.373,
+   "Antimonio": 16.556,
+   "Cadmio": 1.307,
+   "Hierro": 11.111,
+   "Manganeso": 64.474,
+   "Plomo": 3.947,
+   "Zinc": 0.654
+  },
+  "Rímac, río Blanco a Qda. Parac": {
+   "Arsénico": 77.966,
+   "Antimonio": 12.5,
+   "Cadmio": 48.276,
+   "Hierro": 22.034,
+   "Manganeso": 37.288,
+   "Plomo": 24.138,
+   "Zinc": 8.475
+  },
+  "Rímac, Parac a Santa Eulalia": {
+   "Arsénico": 81.25,
+   "Antimonio": 0.0,
+   "Cadmio": 43.75,
+   "Hierro": 31.25,
+   "Manganeso": 10.417,
+   "Plomo": 10.417,
+   "Zinc": 0.0
+  },
+  "Qda. Parac": {
+   "Arsénico": 20.0,
+   "Antimonio": 4.0,
+   "Cadmio": 36.0,
+   "Hierro": 20.0,
+   "Manganeso": 20.0,
+   "Plomo": 4.0,
+   "Zinc": 0.0
+  }
+ },
+ "tabla_pocos_datos": {
+  "Río Santa Eulalia": {
+   "Arsénico": 37.5,
+   "Antimonio": 0.0,
+   "Cadmio": 0.0,
+   "Hierro": 0.0,
+   "Manganeso": 0.0,
+   "Plomo": 0.0,
+   "Zinc": 0.0
+  },
+  "Rímac, Santa Eulalia a La Atarjea": {
+   "Arsénico": 100.0,
+   "Antimonio": 0.0,
+   "Cadmio": 0.0,
+   "Hierro": 0.0,
+   "Manganeso": 0.0,
+   "Plomo": 0.0,
+   "Zinc": 0.0
+  }
+ },
+ "pocos_datos": {
+  "Río Santa Eulalia": [
+   8,
+   4
+  ],
+  "Rímac, Santa Eulalia a La Atarjea": [
+   5,
+   3
+  ]
+ },
+ "series": {
+  "PM-4": {
+   "km": 10.7,
+   "fechas": 12,
+   "cerca_de": "Casapalca"
+  },
+  "M-2": {
+   "km": 11.5,
+   "fechas": 9,
+   "cerca_de": "Casapalca"
+  },
+  "P13": {
+   "km": 29.0,
+   "fechas": 13,
+   "cerca_de": "San Mateo"
+  },
+  "P14": {
+   "km": 29.4,
+   "fechas": 23,
+   "cerca_de": "San Mateo"
+  }
+ },
+ "seis_metales": {
+  "pct_supera": {
+   "Arsénico": 49.0,
+   "Manganeso": 43.8,
+   "Cadmio": 20.2,
+   "Hierro": 16.8,
+   "Antimonio": 11.3,
+   "Plomo": 8.8
+  },
+  "pct_supera_cauce": {
+   "Arsénico": 52.1,
+   "Manganeso": 47.3,
+   "Cadmio": 19.3,
+   "Hierro": 17.0,
+   "Antimonio": 12.3,
+   "Plomo": 9.5
+  },
+  "veces_max": {
+   "Plomo": {
+    "veces": 228.8,
+    "est": "79",
+    "fecha": "2024-02-14",
+    "ubicacion": "cauce del Rímac"
+   },
+   "Antimonio": {
+    "veces": 4.2,
+    "est": "9",
+    "fecha": "2015-06-03",
+    "ubicacion": "cauce del Rímac"
+   },
+   "Hierro": {
+    "veces": 122.7,
+    "est": "79",
+    "fecha": "2024-02-14",
+    "ubicacion": "cauce del Rímac"
+   },
+   "Cadmio": {
+    "veces": 32.4,
+    "est": "79",
+    "fecha": "2024-02-14",
+    "ubicacion": "cauce del Rímac"
+   },
+   "Manganeso": {
+    "veces": 47.4,
+    "est": "79",
+    "fecha": "2024-02-14",
+    "ubicacion": "cauce del Rímac"
+   },
+   "Arsénico": {
+    "veces": 133.0,
+    "est": "79",
+    "fecha": "2024-02-14",
+    "ubicacion": "cauce del Rímac"
+   }
+  },
+  "mezcla": {
+   "Cabecera a río Blanco": {
+    "n": 124,
+    "pct": {
+     "0": 25.8,
+     "1": 36.3,
+     "2": 16.9,
+     "3": 12.9,
+     "4": 8.1
+    }
+   },
+   "Río Blanco a Qda. Parac": {
+    "n": 40,
+    "pct": {
+     "0": 25.0,
+     "1": 22.5,
+     "2": 32.5,
+     "3": 15.0,
+     "4": 5.0
+    }
+   },
+   "Parac a Santa Eulalia": {
+    "n": 28,
+    "pct": {
+     "0": 14.3,
+     "1": 21.4,
+     "2": 25.0,
+     "3": 3.6,
+     "4": 35.7
+    }
+   },
+   "Santa Eulalia a La Atarjea": {
+    "n": 5,
+    "pct": {
+     "0": 0.0,
+     "1": 100.0,
+     "2": 0.0,
+     "3": 0.0,
+     "4": 0.0
+    }
+   }
+  },
+  "mezcla_cauce": {
+   "n": 197,
+   "pct_ninguno": 23.4,
+   "pct_2_o_mas": 43.7
+  }
+ },
+ "periodo": [
+  "2014-07-04",
+  "2026-07-17"
+ ]
+}

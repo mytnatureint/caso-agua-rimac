@@ -1,0 +1,29 @@
+tramo,param,estratos,fechas_estrato,campanas,anio_ini,anio_fin,pct_censurado,S_regional,p_regional,S_campanas,p_campanas,sen_mg_L_anio,mediana_mg_L,sen_pct_anio,ic90_pct_anio,lectura
+"Rímac, cabecera a río Blanco",Antimonio,9,45,53,2014,2026,49.7,2,0.9409,-78,0.2932,0.0007545943811026516,0.01145,6.6,"[-128.5, 133.1]",sin tendencia detectable
+"Rímac, cabecera a río Blanco",Arsénico,9,46,54,2014,2026,31.4,-1,1.0,-16,0.8435,-0.0003469889839691054,0.00979,-3.5,"[-28.3, 3.1]",sin tendencia detectable
+"Rímac, cabecera a río Blanco",Cadmio,9,46,54,2014,2026,49.7,-5,0.7762,-123,0.1084,1.602193283070584e-05,0.0007,2.3,"[-28.0, 70.9]",sin tendencia detectable
+"Rímac, cabecera a río Blanco",Hierro,9,46,54,2014,2026,4.6,10,0.5224,86,0.2634,0.0027780599130237888,0.2813,1.0,"[-2.2, 8.0]",sin tendencia detectable
+"Rímac, cabecera a río Blanco",Manganeso,9,45,54,2014,2026,0.7,17,0.2411,-32,0.6833,0.054548412231031185,0.8897,6.1,"[-3.3, 17.8]",sin tendencia detectable
+"Rímac, cabecera a río Blanco",Plomo,9,46,54,2014,2026,25.0,11,0.4773,17,0.8332,0.00014792067010743575,0.01,1.5,"[-4.5, 14.2]",sin tendencia detectable
+"Rímac, cabecera a río Blanco",Zinc,9,46,54,2014,2026,4.6,12,0.4344,-32,0.6833,0.0024439412484700395,0.19090000000000001,1.3,"[-4.5, 8.6]",sin tendencia detectable
+"Rímac, río Blanco a Qda. Parac",Antimonio,5,28,28,2015,2026,30.4,-3,0.863,-18,0.5135,0.0003819604528127182,0.0052,7.3,,sin tendencia detectable
+"Rímac, río Blanco a Qda. Parac",Arsénico,5,28,28,2015,2026,11.9,8,0.5459,4,0.9082,0.001564774538830081,0.025050000000000003,6.2,"[-3.6, 19.6]",sin tendencia detectable
+"Rímac, río Blanco a Qda. Parac",Cadmio,5,28,28,2015,2026,22.4,-25,0.0384,-53,0.0457,-0.0005422131704005334,0.00545,-9.9,"[-64.9, 72.4]",sin tendencia detectable
+"Rímac, río Blanco a Qda. Parac",Hierro,5,28,28,2015,2026,0.0,-11,0.3882,-3,0.9387,-0.010291270385089979,0.474,-2.2,"[-16.3, 3.2]",sin tendencia detectable
+"Rímac, río Blanco a Qda. Parac",Manganeso,5,28,28,2015,2026,0.0,-1,1.0,9,0.7585,-0.0022493903452443877,0.32735,-0.7,"[-7.9, 3.2]",sin tendencia detectable
+"Rímac, río Blanco a Qda. Parac",Plomo,5,28,28,2015,2026,12.1,4,0.7958,28,0.2994,0.0024714990808592063,0.0264,9.4,"[-11.9, 49.9]",sin tendencia detectable
+"Rímac, río Blanco a Qda. Parac",Zinc,5,28,28,2015,2026,1.7,-29,0.0157,-19,0.4891,-0.07993251849361134,1.20505,-6.6,"[-21.0, -1.1]",sin tendencia detectable
+"Rímac, Parac a Santa Eulalia",Antimonio,2,22,25,2015,2026,50.0,-20,0.2956,-25,0.274,0.000367091077908787,0.00475,7.7,"[-32.7, 48.6]",sin tendencia detectable
+"Rímac, Parac a Santa Eulalia",Arsénico,2,22,25,2015,2026,8.3,6,0.7831,4,0.8912,0.0010204889406286433,0.026,3.9,"[-2.4, 18.0]",sin tendencia detectable
+"Rímac, Parac a Santa Eulalia",Cadmio,2,22,25,2015,2026,31.2,-26,0.1688,-30,0.1862,-0.00021585252807647138,0.00609,-3.5,"[-31.6, 10.0]",sin tendencia detectable
+"Rímac, Parac a Santa Eulalia",Hierro,2,22,25,2015,2026,0.0,14,0.4742,18,0.4384,0.016958490073145368,0.4953,3.4,"[-7.0, 12.6]",sin tendencia detectable
+"Rímac, Parac a Santa Eulalia",Manganeso,2,22,25,2015,2026,0.0,14,0.4742,20,0.3865,0.005940872801082583,0.24,2.5,"[-4.0, 4.3]",sin tendencia detectable
+"Rímac, Parac a Santa Eulalia",Plomo,2,22,25,2015,2026,14.6,37,0.0475,32,0.1577,0.0030051203501094016,0.019,15.8,"[7.6, 38.8]",sin tendencia detectable
+"Rímac, Parac a Santa Eulalia",Zinc,2,22,25,2015,2026,0.0,-16,0.409,-10,0.6816,-0.04134209123979972,1.02,-4.1,"[-16.3, 4.8]",sin tendencia detectable
+"Rímac, Santa Eulalia a La Atarjea",Antimonio,0,0,3,2015,2024,20.0,0,1.0,0,1.0,,0.0030499999999999998,,,datos insuficientes
+"Rímac, Santa Eulalia a La Atarjea",Arsénico,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.01762,,,datos insuficientes
+"Rímac, Santa Eulalia a La Atarjea",Cadmio,0,0,3,2015,2024,40.0,0,1.0,0,1.0,,0.00084,,,datos insuficientes
+"Rímac, Santa Eulalia a La Atarjea",Hierro,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.261,,,datos insuficientes
+"Rímac, Santa Eulalia a La Atarjea",Manganeso,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.08625,,,datos insuficientes
+"Rímac, Santa Eulalia a La Atarjea",Plomo,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.0134,,,datos insuficientes
+"Rímac, Santa Eulalia a La Atarjea",Zinc,0,0,3,2015,2024,0.0,0,1.0,0,1.0,,0.1687,,,datos insuficientes
